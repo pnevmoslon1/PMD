@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import 'dart_feature_demo.dart';
+
 void main() {
   runApp(const MyApp());
 }
@@ -55,7 +57,7 @@ class _MyHomePageState extends State<MyHomePage> {
         ),
       ),
       floatingActionButton: FloatingActionButton(
-        onPressed: _incrementCounter,
+        onPressed: runFeatureDemo,
         tooltip: 'Increment',
         child: const Icon(Icons.add),
       ),
